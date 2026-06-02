@@ -39,3 +39,21 @@ Phase 2: Improve UI
 
 ## Tech Stack
 Typescript
+
+## Run Instructions
+All commands run from the `braindump/` directory (the inner one containing `package.json`).
+
+Install dependencies:
+```
+npm install
+```
+
+Start the Expo dev server (choose platform from the menu):
+```
+npm start
+```
+
+Run directly on iOS simulator:
+```
+npm run ios
+```
